@@ -2,8 +2,13 @@
 
 const filters = ["All", "Active", "Inactive"];
 
-export default function Header({ selected, setSelected }) {
-  return (
+export default function Header({
+  selected,
+  setSelected,
+}: {
+  selected: string;
+  setSelected: (value: string) => void;
+}) {  return (
     <div className="lg:flex lg:items-center lg:justify-between py-6 px-6">
       <h1 className="text-center text-xl lg:text-left text-2xl font-bold text-gray-900">
         Extensions List

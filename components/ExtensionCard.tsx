@@ -75,7 +75,7 @@ const extensions = [
   },
 ];
 
-export default function ExtensionCard({ selected }) {
+export default function ExtensionCard({ selected }:  { selected: string }) {
   const filteredExtensions = extensions.filter((ext) => {
     if (selected === "All") return true;
     if (selected === "Active") return ext.isActive;
